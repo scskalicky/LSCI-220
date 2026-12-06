@@ -12,6 +12,7 @@ dependencies = [
     "scikit-learn",
     "ruff>=0.17.3",
     "gensim>=4.4.0",
+    "pandas>=3.1.2",
 ]
 
 [tool.uv]
